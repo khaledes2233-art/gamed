@@ -1,0 +1,175 @@
+:root{
+    --primary: #00f2ff;
+    --secondary: #7000ff;
+    --dark: #080808;
+    --card-bg: #151515;
+}
+body{
+    background-color: var(--dark);
+    margin: 0px;
+    padding: 0px;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+nav{
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    position: sticky;
+    z-index: 999;
+    top: 0px;
+}
+nav h1{
+    font-weight: 800;
+    margin: 0px;
+}
+nav span{
+    color: var(--primary);
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav li{
+    list-style: none;
+    transition: all 0.5;
+}
+nav li:hover{
+    transform: scale(1.4);
+    color:  var(--primary);
+}
+nav ul{
+    width: 25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px;
+}
+nav a:hover{
+    color: var(--primary);
+}
+nav button{
+    padding: 10px 15px;
+    border-radius: 10px;
+    background: linear-gradient(45deg , var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10% 8%;
+}
+#main aside img{
+    width: 100%;
+}
+#main aside h1{
+    font-size: 90px;
+}
+#main aside span{
+    -webkit-text-stroke: 1px var(--primary);
+    color: transparent;
+    text-shadow: 0px 0px 20px var(--secondary);
+}
+#main aside img{
+    box-shadow: 2px 2px 20px var(--primary);
+}
+@media (max-width: 992px){
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul {
+        width: 50%;
+        display: flex;
+        gap: 20px;
+        padding: 0px;
+        justify-content: space-between;
+    }
+    nav h1{
+        font-size: x-large;
+    }
+    #main{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0px;
+        gap: 50px;
+    }
+    #main aside h1{
+        font-size: 40px;
+    }
+    #main aside img{
+        width: 40%;
+    }
+}
+#stat{
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+#stat h3,#stat p{
+    margin: 0px;
+}
+#stat div{
+    border-left: 3px solid var(--secondary);
+    padding-left: 20px;
+    text-align: center;
+}
+#exc{
+    text-align: center;
+    margin-bottom: 25px;
+}
+.exc1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.exc2{
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    text-align: left;
+    width: 300px;
+    transition: all 1s;
+}
+.exc2 img{
+    border-radius: 25px;
+    height: 200px;
+    width: 300px;
+}
+.exc2 span{
+    position: absolute;
+    top:  20px;
+    background-color: var(--secondary);
+    color: white;
+    border-radius: 15px;
+    padding: 8px;
+}
+.exc2 button{
+    background-color: var(--primary);
+    text-align: end;
+    color: black; 
+    padding: 10px;
+    border-radius: 100%;
+    float: right;
+    transition: all 1s;
+}
+.exc2:hover{
+    transform: translateX(10px) rotate(-5deg);
+    border-color: var(--primary);
+}
+.exc2 button:hover{
+    padding: 15px;
+    transform: scale(1.1);
+}
